@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div {
+    width: 1270px;
+    margin: 0 auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.links {
+    display: flex;
+}
+
+.links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    gap: 30px;
+    transition: 1s;
+}
+
+.links a:hover {
+    color: #EA625C;
+}
+
+.links h5 {
+    font-size: 100%;
+    font-weight: 250;
+    color: #666666;
+    margin-left: 40px;
+}
+
+/* main */
+.matin {
+    display: flex;
+    justify-content: space-between;
+}
+
+.matin img {
+    width: 490px;
+    height: 500px;
+    margin-top: 151px;
+}
+
+.h1lar h1 {
+    font-size: 50px;
+    line-height: 120%;
+    margin-left: 125px;
+    margin-top: 230px;
+}
+
+.h1lar p {
+    width: 490px;
+    margin-left: 175px;
+    height: 120px;
+    gap: 40px;
+    color: #777777;
+    line-height: 150%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #EA625C;
+    border: #EA625C;
+    color: #FFFFFF;
+    padding: 12px;
+    width: 260px;
+    height: 51px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 150%;
+    text-align: center;
+    text-transform: uppercase;
+    margin-left: 125px;
+    transition: 1s;
+}
+
+.btn:hover {
+    color: gainsboro;
+    background-color: #000000;
+    border-radius: 20px 20px 20px 20px;
+    border: #000000;
+}
+
+/* 22222 */
+.kop {
+    display: flex;
+    gap: 80px;
+    margin-left: 125px;
+    margin-right: 125px;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+
+.kop h6 {
+    width: 280px;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #222222;
+}
+
+.kop p {
+    width: 280px;
+    margin-top: 30px;
+    color: #333333;
+}
+
+.kop h5 {
+    margin-top: 20px;
+    color: #EA625C;
+}
+
+.lol {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lol1 h1 {
+    width: 350px;
+    color: #000000;
+    /* margin-left: 125px;
+    margin-top: 180px; */
+}
+
+.lol1 p {
+    color: #777777;
+    font-weight: 400;
+    font-size: 10px;
+    width: 300px;
+}
+
+.lol1 img {
+    width: 300;
+    height: 450px;
+}
